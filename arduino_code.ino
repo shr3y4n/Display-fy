@@ -4,11 +4,11 @@
 #include <Adafruit_GFX.h>
 #include <Adafruit_SSD1306.h>
 
-char ssid[] = "Shreyan's A15";
-char pass[] = "cal2boys";
+char ssid[] = "ENTER YOUR OWN";
+char pass[] = "ENTER YOUR OWN";
 
 WiFiClient wifi;
-HttpClient client = HttpClient(wifi, "10.210.236.73", 5000); // YOUR PC IP
+HttpClient client = HttpClient(wifi, "ENTER YOUR OWN IP", 5000); // YOUR PC IP
 
 Adafruit_SSD1306 display(128, 64, &Wire);
 
